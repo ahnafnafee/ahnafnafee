@@ -8,7 +8,7 @@
 
 - 📫 How to reach me **ahnafnafee@gmail.com**
 
-- 📄 Know about my experiences [Resume](https://mega.nz/file/CzQ0FSpa#uxOnLguTlP1y8N9rIukzkFXe7HncMHhSMnMr__L9-64)
+- 📄 Know about my experiences [Resume](https://www.ahnafnafee.dev/AhnafAnNafeeResume.pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
