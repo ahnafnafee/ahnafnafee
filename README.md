@@ -161,12 +161,6 @@ Human–computer interaction in XR / immersive environments — blending percept
 
 </div>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahnafnafee&theme=tokyo-night&hide_border=true&bg_color=00000000&area=true" alt="GitHub contribution activity graph" />
-
-</div>
-
 ---
 
 ## 🎯 Featured Work
