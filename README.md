@@ -14,7 +14,7 @@ DCXR Lab, Drexel University, Paychex, Dynasty 11 Studios, PHL Collective.
 <h1>Hi there, I'm Ahnaf An Nafee</h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=5B8DEE&center=true&vCenter=true&width=720&lines=Computer+Science+PhD+Student+%40+GMU+%E2%80%94+DCXR+Lab;AI+%2B+3D+Graphics+Researcher;Software+Engineer+%7C+DevOps+%7C+Cloud+Infrastructure;Ex-CTO+%40+Dynasty+11+%7C+Ex-DevOps+%40+Paychex;Generative+AI+%E2%80%A2+Real-Time+Rendering+%E2%80%A2+HCI+%E2%80%A2+XR" alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=5B8DEE&center=true&vCenter=true&width=720&lines=Computer+Science+PhD+Student+%40+George+Mason;HCI+%7C+ML+Systems+%7C+Research+Engineering;Unity+%7C+Python+%7C+Interactive+Systems;Former+CTO+%40+Dynasty+11;Former+DevOps+Engineer+%40+Mindex;Summer+2027+Research+Internships" alt="What I do" />
 </a>
 
 <p>
@@ -41,11 +41,11 @@ DCXR Lab, Drexel University, Paychex, Dynasty 11 Studios, PHL Collective.
 
 ## 🧑‍🔬 About Me
 
-I'm a **Computer Science PhD student** at **George Mason University** (DCXR Lab), researching the intersection of **artificial intelligence** and **3D computer graphics**. Before grad school, I spent 4+ years shipping production systems — as a **DevOps Engineer at Paychex** and as **CTO at Dynasty 11 Studios**, where I led engineering teams building cloud-native platforms on AWS, Kubernetes, and OpenShift.
+I'm a **Computer Science PhD student** at **George Mason University**, focused on human-computer interaction and interactive systems, with anticipated graduation in June 2029. I have worked with the DCXR Lab since January 2026 and held a Graduate Research Assistant appointment in Summer 2026. Before grad school, I was a **DevOps Engineer at Mindex, working as a contractor for Paychex**, and **CTO at Dynasty 11 Studios**.
 
-My work lives at the seam between **novel ML research** and **scalable, real-world systems engineering**. I care about building things that are both scientifically interesting *and* operationally robust.
+My work combines Unity/C# and Python research tooling with mobile/backend engineering, recommendation pipelines, and reproducible performance evaluation. I am seeking Summer 2027 research internships in HCI, human-centered AI, graphics, and ML systems.
 
-- 🔭 **Currently researching:** generative AI for 3D content creation, ML-driven graphics pipelines, and immersive HCI
+- 🔭 **Current work:** interactive research software, high-level classification tooling, and reproducible computational evaluation
 - 🌱 **Currently learning:** neural fields, diffusion models, differentiable rendering
 - 💬 **Ask me about:** AI × graphics, Kubernetes/OpenShift, CI/CD pipelines, technical leadership, game dev
 - 🤝 **Open to:** research collaborations, open-source contributions, internships, speaking opportunities
@@ -60,19 +60,19 @@ My work lives at the seam between **novel ML research** and **scalable, real-wor
 <td width="33%" valign="top">
 
 ### 🎨 Generative AI × 3D
-AI-driven creative workflows for 3D content generation — diffusion models, neural fields, and controllable asset synthesis for production pipelines.
+Research interests include controllable 3D content generation and creative tools. These interests are separate from completed project results.
 
 </td>
 <td width="33%" valign="top">
 
-### 🔧 ML for Graphics
-Machine learning applied to traditional graphics problems — UV mapping, stylization, non-photorealistic rendering (NPR), and real-time shading.
+### 🔧 Graphics evaluation
+Course work includes a factorial computational benchmark of mesh-decimation approaches, documented in a course report.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🖥️ Immersive HCI
-Human–computer interaction in XR / immersive environments — blending perception, interaction design, and real-time rendering.
+Unity/C# and Python tooling supporting IRB-approved human-subjects research. My contribution is research-software engineering; completed participant-study findings are not claimed.
 
 </td>
 </tr>
@@ -84,14 +84,19 @@ Human–computer interaction in XR / immersive environments — blending percept
 
 | Role | Organization | Period |
 | --- | --- | --- |
-| 🎓 Graduate Teaching Assistant | George Mason University — DCXR Lab | Aug 2025 – Present |
-| ☁️ DevOps Engineer | Paychex | Feb 2023 – Aug 2025 |
+| 🎓 Graduate Teaching Assistant | George Mason University | Aug 2025 - May 2026; Aug 2026 - Present |
+| Researcher; GRA appointment in Summer 2026 | DCXR Lab, George Mason University | Jan 2026 - Present |
+| ☁️ DevOps Engineer | Mindex, contractor for Paychex | Feb 2023 - Aug 2025 |
 | 🚀 Chief Technology Officer | Dynasty 11 Studios | Jun 2022 – Feb 2023 |
 | 💻 Software Engineer | Dynasty 11 Studios | Sep 2021 – Jun 2022 |
 | 📚 Teaching Assistant | Drexel University | Sep 2021 – Jun 2022 |
-| 🎮 Technical Programmer | PHL Collective | Mar 2021 – Sep 2021 |
+| 🎮 Technical Engineer | PHL Collective | Mar 2021 - Sep 2021 |
 
-**Selected impact:** reduced infrastructure cost by **80%** • eliminated certificate-related downtime by **100%** • cut manual release effort by **85%** • shipped gameplay systems in *DC's Justice League: Cosmic Chaos*.
+**Selected impact:** reduced cloud costs by **80%** at Dynasty 11 Studios; standardized Kubernetes/OpenShift deployments across **10+ service teams** at Mindex; automated TLS renewals, eliminating manual work and reported certificate-expiration downtime.
+
+Player 2 is continuing independent work, separate from my former CTO appointment. Its recommendation pipeline uses Python/LightGBM and Java shadow scoring. Scale tests use synthetic data: a one-million-user warm-feed benchmark improved from 7.4 seconds to 0.70-1.69 seconds, while modeled mixed-workload capacity increased from 39 to 330 requests per second. These are test results, not production user counts or demonstrated recommendation-quality gains.
+
+I also completed two independent offline recommendation studies on the public MovieLens 1M explicit-rating dataset. The temporal LambdaRank comparison did not beat its validation-selected popularity control (NDCG@10 0.108 vs. 0.190; paired difference -0.082, 95% interval [-0.093, -0.071]). A separate next-positive-rating study found a causal Transformer exceeded a GRU by 0.014 NDCG@10 (95% paired user-bootstrap interval [0.008, 0.020]), while its descriptive gap over recent popularity was only 0.0013. Both studies evaluate observed rating activity, not exposure, views, engagement, or online lift.
 
 📄 **Full details:** [resume.pdf](./resume.pdf)
 
@@ -170,7 +175,7 @@ Check out my portfolio at **[ahnafnafee.dev/portfolio](https://www.ahnafnafee.de
 - 🎮 **Game development** — Unity, Unreal Engine, gameplay systems, shipped titles
 - 🎨 **3D graphics & technical art** — shaders, real-time rendering, procedural generation
 - 💻 **Full-stack applications** — React, Node.js, TypeScript, cloud-native backends
-- 🤖 **AI/ML research implementations** — generative models, computer vision, graphics ML
+- 🤖 **Applied ML tooling**: offline recommendation evaluation, shadow scoring, and local document processing
 
 ---
 

@@ -1,169 +1,119 @@
-%% Ahnaf An Nafee — ATS-Optimized Resume
-%% Single-column, single-page friendly, standard fonts, parseable by ATS.
-%% Build: pdflatex resume.tex
-
-\documentclass[letterpaper,10pt]{article}
-
-\usepackage[margin=0.55in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
-\usepackage{microtype}
-\usepackage{enumitem}
-\usepackage{titlesec}
-\usepackage{hyperref}
-\usepackage{xcolor}
-\usepackage{parskip}
-
-\definecolor{accent}{HTML}{1F3A5F}
-
-\hypersetup{
-  colorlinks=true,
-  urlcolor=accent,
-  linkcolor=accent,
-  pdftitle={Ahnaf An Nafee - Resume},
-  pdfauthor={Ahnaf An Nafee},
-  pdfsubject={Resume},
-  pdfkeywords={Software Engineer, AI Researcher, DevOps, Machine Learning, Computer Graphics, Kubernetes, AWS, Python, PyTorch, Distributed Systems, CI/CD, Cloud Infrastructure, PhD, Computer Science}
-}
-
-\pagestyle{empty}
+% Build: lualatex -interaction=nonstopmode -halt-on-error resume.tex
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=15mm,bottom=15mm,left=17mm,right=17mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Inter}[Renderer=Basic,Kerning=Off,Ligatures=NoCommon,RawFeature=-tlig]
+\newfontfamily\signalfont{Fira Mono}
+\usepackage{xcolor,enumitem,ragged2e,needspace,fancyhdr,hyperref}
+\definecolor{Ink}{HTML}{171717}
+\definecolor{Muted}{HTML}{525252}
+\definecolor{Rule}{HTML}{D4D4D4}
+\definecolor{SignalBlue}{HTML}{3B1EF6}
+\definecolor{SignalCyan}{HTML}{00A9C8}
+\definecolor{SignalMagenta}{HTML}{D92A91}
+\hypersetup{colorlinks=true,urlcolor=SignalBlue,pdftitle={Ahnaf An Nafee - Resume},pdfauthor={Ahnaf An Nafee},pdfsubject={HCI, ML systems, and research engineering},pdfpagemode=UseNone}
+\urlstyle{same}
 \setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
 \raggedbottom
-\raggedright
-
-% --- Section formatting ------------------------------------------------------
-\titleformat{\section}
-  {\color{accent}\large\bfseries}
-  {}{0em}{\MakeUppercase}[{\color{accent}\vspace{-6pt}\hrulefill\vspace{-4pt}}]
-\titlespacing*{\section}{0pt}{8pt}{4pt}
-
-\titleformat{\subsection}
-  {\normalsize\bfseries}
-  {}{0em}{}
-\titlespacing*{\subsection}{0pt}{4pt}{2pt}
-
-% --- Custom commands ---------------------------------------------------------
-\newcommand{\role}[4]{%
-  \textbf{#1} \hfill \textit{#3}\\[-1pt]
-  \textit{#2} \hfill \textit{#4}\par\vspace{2pt}
-}
-
-\newcommand{\education}[4]{%
-  \textbf{#1} \hfill \textit{#3}\\[-1pt]
-  \textit{#2} \hfill \textit{#4}\par\vspace{2pt}
-}
-
-\newlist{tightitemize}{itemize}{1}
-\setlist[tightitemize]{leftmargin=1.3em, topsep=2pt, itemsep=1pt, parsep=0pt, label=\textbullet}
-
-% =============================================================================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{{\signalfont\fontsize{7.2}{8.2}\selectfont\color{Muted}AHNAF AN NAFEE // \thepage}}
+\setlength{\footskip}{8mm}
+\setlist[itemize]{leftmargin=4.2mm,labelsep=1.8mm,itemsep=2.5pt,topsep=3pt,parsep=0pt,partopsep=0pt,label={\color{SignalBlue}\textbullet}}
+\newcounter{resumesection}
+\newcommand{\resumesection}[1]{\Needspace{5\baselineskip}\vspace{8pt}\stepcounter{resumesection}{\signalfont\fontsize{8}{9}\selectfont\bfseries\color{SignalBlue}[0\arabic{resumesection}]}\hspace{2.2mm}{\fontsize{12}{14}\selectfont\bfseries\MakeUppercase{#1}}\par\vspace{3pt}{\color{SignalBlue}\rule{17mm}{0.9pt}}{\color{Rule}\rule{\dimexpr\linewidth-17mm\relax}{0.45pt}}\par\vspace{4pt}}
+\newcommand{\entry}[4]{\Needspace{5\baselineskip}{\bfseries #1}\hfill{\signalfont\fontsize{7.8}{9}\selectfont\color{Muted}#4}\par{\itshape #2}\hfill{\fontsize{9}{11}\selectfont\color{Muted}#3}\par}
+\newcommand{\entryspace}{\vspace{5pt}}
+\newcommand{\skillline}[2]{\textbf{#1}: #2\par\vspace{3pt}}
 \begin{document}
+\color{Ink}\RaggedRight\fontsize{10.2}{12.4}\selectfont
+{\signalfont\fontsize{8}{10}\selectfont\bfseries\color{SignalBlue}HCI // ML SYSTEMS // RESEARCH ENGINEERING}\par
+\vspace{3pt}
+{\fontsize{29}{31}\selectfont\bfseries Ahnaf An Nafee}\par
+\vspace{3pt}
+{\color{SignalCyan}\rule{0.16\linewidth}{1.15pt}}\hspace{1.5mm}{\color{SignalMagenta}\rule{0.10\linewidth}{1.15pt}}\hspace{1.5mm}{\color{SignalBlue}\rule{0.68\linewidth}{1.15pt}}\par
+\vspace{4pt}
+{\bfseries Computer Science PhD Student | George Mason University}\par
+\vspace{3pt}
+{\signalfont\fontsize{7.7}{9.5}\selectfont\color{Muted}Manassas, VA | +1 540 252 8738 | \href{mailto:ahnafnafee@gmail.com}{ahnafnafee@gmail.com}}\par
+{\signalfont\fontsize{7.7}{9.5}\selectfont\color{Muted}\href{https://www.ahnafnafee.dev}{ahnafnafee.dev} | \href{https://www.linkedin.com/in/ahnafnafee}{linkedin.com/in/ahnafnafee} | \href{https://github.com/ahnafnafee}{github.com/ahnafnafee}}\par
+\vspace{8pt}
+Computer Science PhD student focused on human-computer interaction, with industry experience in platform engineering and mobile/backend product delivery. At the DCXR Lab, I formulate hypotheses, design and pilot-test experiments, and integrate Unity/C\# and Python study systems. Former CTO seeking Summer 2027 research internships in HCI, human-centered AI, graphics, and ML systems.
 
-% --- Header ------------------------------------------------------------------
-\begin{center}
-  {\LARGE\bfseries\color{accent} Ahnaf An Nafee}\\[3pt]
-  {\normalsize Software Engineer \textbar{} AI Researcher \textbar{} DevOps \& Cloud Infrastructure}\\[4pt]
-  \small
-  \href{mailto:ahnafnafee@gmail.com}{ahnafnafee@gmail.com} \textbar{}
-  540-252-8738 \textbar{}
-  United States\\
-  \href{https://linkedin.com/in/ahnafnafee}{linkedin.com/in/ahnafnafee} \textbar{}
-  \href{https://github.com/ahnafnafee}{github.com/ahnafnafee} \textbar{}
-  \href{https://www.ahnafnafee.dev/}{ahnafnafee.dev} \textbar{}
-  \href{https://scholar.google.com/citations?user=u15DO0cAAAAJ}{Google Scholar}
-\end{center}
+\resumesection{Education}
+\entry{George Mason University}{PhD in Computer Science, in progress}{Fairfax, VA}{AUG 2025 - PRESENT}
+Anticipated graduation: June 2029. Research focus: human-computer interaction and interactive systems. DCXR Lab researcher.
+\entryspace
+\entry{Drexel University}{BS in Computer Science, Magna Cum Laude}{Philadelphia, PA}{SEP 2018 - JUN 2022}
+Concentrations in Artificial Intelligence and Game Programming \& Development. Four-year co-op program.
 
-% --- Summary -----------------------------------------------------------------
-\section*{Summary}
-Computer Science PhD candidate and full-stack engineer with 4+ years of industry experience spanning
-distributed systems, cloud-native infrastructure, and applied AI/ML research. Proven track record
-delivering production-grade platforms at scale: reduced infrastructure cost by 80\%, automated
-release pipelines cutting manual effort by 85\%, and eliminated certificate-related downtime by 100\%.
-Former CTO leading cross-functional engineering teams; now advancing research at the intersection of
-generative AI, 3D computer graphics, and human--computer interaction. Seeking software engineering,
-machine learning, and research-engineering roles where systems thinking meets scientific rigor.
+\resumesection{Research experience}
+\entry{DCXR Lab, George Mason University}{Researcher; Graduate Research Assistant appointment in Summer 2026}{Fairfax, VA}{JAN 2026 - PRESENT}
+\begin{itemize}
+\item Formulate hypotheses and design experiments for IRB-approved human-subjects research; integrate and pilot-test Unity/C\# and Python study systems for fNIRS-informed classification, synchronized telemetry, preprocessing, and data-quality checks.
+\end{itemize}
 
-% --- Skills ------------------------------------------------------------------
-\section*{Technical Skills}
-\textbf{Languages:} Python, Go, Java, C++, TypeScript, JavaScript, SQL, GLSL, Bash\\
-\textbf{AI / ML:} PyTorch, TensorFlow, Generative AI, Deep Learning, Computer Vision, Diffusion Models, LLMs, Reinforcement Learning, MLOps\\
-\textbf{Graphics \& XR:} 3D Computer Graphics, Real-Time Rendering, Shader Programming, Unity, Unreal Engine, WebGL, Procedural Generation\\
-\textbf{Cloud \& DevOps:} AWS, Kubernetes, OpenShift, Docker, Terraform, CI/CD, GitHub Actions, Jenkins, Gradle, Maven, Helm, Observability\\
-\textbf{Backend \& Systems:} Distributed Systems, Microservices, REST, gRPC, WebSockets, OAuth, RBAC, System Design, High Availability\\
-\textbf{Frontend:} React, Node.js, Next.js, Redux, HTML5, CSS3\\
-\textbf{Methods:} Agile, Scrum, Test-Driven Development, Code Review, Technical Leadership, Cross-Functional Collaboration\\
-\textbf{Languages (Spoken):} English (Full Professional), Bangla (Native)
+\resumesection{Selected projects and evaluation}
+\entry{Player 2}{Continuing independent development}{Mobile, web, and backend}{ONGOING}
+\begin{itemize}
+\item Evolved a nine-repository iOS, Android, and web platform using Java/Spring, PostgreSQL/Redis, cloud infrastructure, release automation, and observability.
+\item Built feed, matchmaking, and discovery ranking with attributed feedback, Python/LightGBM training, and Java shadow scoring; learned-model ranking remains shadow-only.
+\item Benchmarked one million synthetic users; removed full-table and N+1 work to cut warm-feed time from 7.4 seconds to 0.70-1.69 seconds and raise modeled capacity from 39 to 330 requests/second.
+\item Added 15-locale and right-to-left support; reduced feed p99 frame time from 101 ms to 36 ms and jank from 9.6\% to 4.1\%.
+\end{itemize}
+\entryspace
+\entry{Offline recommendation studies}{Independent research projects}{Python, PyTorch, LightGBM, MovieLens 1M}{2026}
+\begin{itemize}
+\item Evaluated temporal LambdaRank against validation-selected popularity on 961 held-out users (NDCG@10 0.108 vs. 0.190; paired difference -0.082, 95\% interval [-0.093, -0.071]); kept the higher-scoring test-only item-kNN result descriptive.
+\item Compared PyTorch GRU and causal Transformer next-rating rankers (Transformer-minus-GRU +0.014 NDCG@10; 95\% paired user-bootstrap interval [+0.008, +0.020]); built temporal-leakage, cold-history, artifact, and CPU/GPU cost checks. Outcomes reflect rating activity, not engagement.
+\end{itemize}
 
-% --- Experience --------------------------------------------------------------
-\section*{Experience}
+\newpage
+{\signalfont\fontsize{8}{10}\selectfont\bfseries\color{SignalBlue}AHNAF AN NAFEE // ENGINEERING AND TEACHING}\par
+\resumesection{Industry experience}
+\entry{Mindex}{DevOps Engineer, contractor for Paychex under Mindex}{United States}{FEB 2023 - AUG 2025}
+\begin{itemize}
+\item Standardized Kubernetes/OpenShift deployment patterns across 10+ service teams, establishing a consistent path for production releases.
+\item Designed and rolled out OpenShift role-based access controls with security and infrastructure partners to address privilege-escalation risk on a shared platform.
+\item Automated the TLS certificate lifecycle, eliminating manual renewals and reported certificate-expiration downtime.
+\item Built Gradle tooling for container-image certification, reducing CI/CD congestion and contributing to a reported 10\% reduction in annual operating expense.
+\end{itemize}
+\entryspace
+\entry{Dynasty 11 Studios}{Chief Technology Officer}{United States}{JUN 2022 - FEB 2023}
+\begin{itemize}
+\item Promoted to CTO within nine months; owned Player 2's technical roadmap and led a distributed team across React Native, Java/Spring, PostgreSQL, AWS, and product delivery.
+\item Advanced the award-winning prototype toward production readiness across matchmaking, chat, community, and marketplace features; reduced cloud costs by 80\% through architecture and delivery changes.
+\end{itemize}
+\entryspace
+\entry{Dynasty 11 Studios}{Software Engineer}{United States}{SEP 2021 - JUN 2022}
+\begin{itemize}
+\item Built the React Native and Java/Spring foundation across authentication, STOMP/WebSocket chat, matchmaking, PostgreSQL services, and repeatable mobile/backend releases.
+\end{itemize}
+\entryspace
+\entry{PHL Collective}{Technical Engineer}{United States}{MAR 2021 - SEP 2021}
+Contributed Unity/C\# engineering and real-time technical work within a game-development team.
+\entryspace
+\entry{giffot.ai}{UX Designer}{Early-stage product team}{FEB 2020 - MAR 2020}
+Contributed user-experience design work to an early-stage product team.
 
-\role{Graduate Teaching Assistant}{George Mason University --- DCXR Lab}{Aug 2025 -- Present}{Fairfax, VA}
-\begin{tightitemize}
-  \item Mentor 60+ graduate and undergraduate students in algorithms, systems, and applied machine learning, driving measurable improvements in lab completion and conceptual mastery.
-  \item Design coursework, lab exercises, and evaluation rubrics aligned with modern software engineering best practices.
-\end{tightitemize}
+\resumesection{Teaching experience}
+\entry{George Mason University}{Graduate Teaching Assistant}{Fairfax, VA}{AUG 2026 - PRESENT}
+{\signalfont\fontsize{7.8}{9}\selectfont\color{Muted}PRIOR APPOINTMENT: AUG 2025 - MAY 2026}\par
+Support computer science coursework and labs through instruction, debugging, and student mentorship.
+\entryspace
+\entry{Drexel University}{Teaching Assistant}{Philadelphia, PA}{SEP 2021 - JUN 2022}
+Supported programming assignments, course concepts, and technical problem-solving.
 
-\role{DevOps Engineer}{Paychex}{Feb 2023 -- Aug 2025}{Rochester, NY}
-\begin{tightitemize}
-  \item Architected and led a cross-team standardization of Kubernetes/OpenShift deployment dictionaries across 10+ service teams, eliminating configuration conflicts and accelerating developer velocity.
-  \item Designed and rolled out Role-Based Access Control (RBAC) policies in OpenShift in partnership with security and infrastructure teams, hardening the platform against privilege-escalation risks.
-  \item Automated end-to-end TLS certificate lifecycle management, eliminating manual renewals and reducing certificate-expiration-related downtime by \textbf{100\%}.
-  \item Built a Gradle plugin for container image certification that streamlined CI/CD workflows, reduced build-pipeline congestion, and lowered operational expenses by \textbf{10\% annually}.
-  \item Championed infrastructure-as-code and observability best practices; partnered with SREs to improve deployment reliability and mean time to recovery (MTTR).
-\end{tightitemize}
-
-\role{Chief Technology Officer}{Dynasty 11 Studios}{Jun 2022 -- Feb 2023}{Wayne, PA}
-\begin{tightitemize}
-  \item Owned end-to-end technical strategy, architecture, and execution as CTO; led engineering across backend, frontend, and cloud teams shipping a consumer-facing matchmaking platform.
-  \item Spearheaded migration of monolithic backend to a microservices architecture on AWS, cutting application load and cloud spend by \textbf{80\%} through right-sizing, autoscaling, and serverless adoption.
-  \item Introduced CI/CD with GitHub Actions and Maven, automating builds, tests, and deployments; reduced manual release effort by \textbf{85\%} and eliminated deploy-day toil.
-  \item Recruited, mentored, and led multiple student engineering pods through full microservice design, implementation, and production rollout.
-  \item Drove weekly stakeholder syncs, aligning product, design, and engineering on roadmap, scope, and delivery milestones.
-\end{tightitemize}
-
-\role{Software Engineer}{Dynasty 11 Studios}{Sep 2021 -- Jun 2022}{Wayne, PA}
-\begin{tightitemize}
-  \item Engineered a real-time chat subsystem using STOMP over WebSockets in Java, supporting thousands of concurrent users with low-latency delivery.
-  \item Integrated 20+ REST endpoints across third-party and OAuth-based identity providers, enabling secure, scalable authentication and data exchange.
-  \item Optimized client-side state management with Redux, cutting chat-service performance bottlenecks by \textbf{80\%}.
-  \item Designed data pipelines and APIs powering the matchmaking recommendation engine serving thousands of active users.
-\end{tightitemize}
-
-\role{Teaching Assistant}{Drexel University --- College of Computing \& Informatics}{Sep 2021 -- Jun 2022}{Philadelphia, PA}
-\begin{tightitemize}
-  \item Facilitated weekly labs and mentored students in systems engineering, programming fundamentals, and technical project management.
-  \item Developed hands-on demonstrations translating abstract computer-science concepts into practical, assessable skills.
-\end{tightitemize}
-
-\role{Technical Programmer}{PHL Collective}{Mar 2021 -- Sep 2021}{Philadelphia, PA}
-\begin{tightitemize}
-  \item Shipped gameplay systems and parameterized shaders for \textit{DC's Justice League: Cosmic Chaos} (multi-platform console/PC release).
-  \item Built modular game-manager scripts that streamlined designer workflows and accelerated feature iteration.
-  \item Partnered with technical artists to create customizable, performance-tuned shaders optimized for runtime rendering.
-  \item Executed integration and stress testing via Mantis, delivering actionable, developer-ready bug reports.
-\end{tightitemize}
-
-% --- Education ---------------------------------------------------------------
-\section*{Education}
-
-\education{Ph.D. in Computer Science}{George Mason University --- DCXR Lab}{}{Fairfax, VA} % Date: 2025 -- Expected 2030
-\begin{tightitemize}
-  \item Research focus: generative AI for 3D content creation, machine-learning-driven graphics pipelines (UV mapping, non-photorealistic rendering), and human--computer interaction in immersive XR environments.
-\end{tightitemize}
-
-\education{B.S. in Computer Science}{Drexel University}{}{Philadelphia, PA} % Date: 2018 -- 2022
-\begin{tightitemize}
-  \item Honors: Dean's List; Founder's Scholarship.
-  \item Relevant coursework: Algorithms, Operating Systems, Distributed Computing, Computer Graphics, Machine Learning, Software Engineering.
-\end{tightitemize}
-
-% --- Selected Projects / Research -------------------------------------------
-\section*{Research \& Selected Projects}
-\begin{tightitemize}
-  \item \textbf{AI-Driven 3D Content Generation} --- Researching generative models (diffusion, neural fields) for automated, controllable 3D asset creation in production-grade graphics pipelines.
-  \item \textbf{ML for Graphics Pipelines} --- Exploring learning-based approaches to UV mapping, stylization, and non-photorealistic rendering (NPR) for real-time applications.
-  \item \textbf{Portfolio \& Publications} --- Additional projects, technical artwork, and game development work available at \href{https://www.ahnafnafee.dev/portfolio}{ahnafnafee.dev/portfolio}.
-\end{tightitemize}
-
+\resumesection{Technical skills and recognition}
+\skillline{Programming}{Python, Java, Go, C++, C\#, Rust, TypeScript, JavaScript, SQL, Bash.}
+\skillline{Research and ML tools}{Unity, NumPy, pandas, SciPy, scikit-learn, LightGBM; research instrumentation, data-quality validation, offline evaluation, synthetic load testing.}
+\skillline{Platforms}{React Native, React, Java/Spring, PostgreSQL, Redis, AWS, Kubernetes, OpenShift, Docker, Terraform, GitHub Actions, Jenkins, Gradle, Cloudflare.}
+\skillline{Recognition}{Drexel Senior Project Showcase Winner for Player 2; Dean's List; Founder's Scholarship.}
+\skillline{Languages}{English (full professional proficiency); Bangla (native).}
 \end{document}
