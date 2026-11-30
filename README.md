@@ -1,38 +1,25 @@
-<!--
-Ahnaf An Nafee · Computer Science PhD Student · AI Researcher · Software Engineer
-Keywords: AI, Machine Learning, Deep Learning, Generative AI, 3D Computer Graphics,
-Real-Time Rendering, Shader Programming, PyTorch, TensorFlow, Python, Go, C++,
-Kubernetes, OpenShift, AWS, Cloud Infrastructure, DevOps, CI/CD, Unity, Unreal Engine,
-WebGL, HCI, Human-Computer Interaction, XR, Immersive Graphics, George Mason University,
-DCXR Lab, Drexel University, Paychex, Dynasty 11 Studios, PHL Collective.
--->
-
 <div align="center">
 
-<img src="https://ik.imagekit.io/8ieg70pvks/profile?tr=w-200,h-200" alt="Ahnaf An Nafee - AI Researcher and Software Engineer" width="150" height="150" style="border-radius:50%;" />
+<img src="https://ik.imagekit.io/8ieg70pvks/profile?tr=w-200,h-200,r-max,f-png" alt="Ahnaf An Nafee, human-computer interaction researcher at George Mason University" width="150" />
 
 <h1>Hi there, I'm Ahnaf An Nafee</h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=5B8DEE&center=true&vCenter=true&width=720&lines=Computer+Science+PhD+Student+%40+George+Mason;HCI+%7C+ML+Systems+%7C+Research+Engineering;Unity+%7C+Python+%7C+Interactive+Systems;Former+CTO+%40+Dynasty+11;Former+DevOps+Engineer+%40+Mindex;Summer+2027+Research+Internships" alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=5B8DEE&center=true&vCenter=true&width=720&lines=Immersive+HCI+%7C+Unity+XR+%7C+Research+Engineering;Computer+Science+PhD+%40+George+Mason+University;Human-Centered+AI+%7C+3D+Graphics;Seeking+Summer+2027+Research+Internships" alt="Immersive HCI, Unity XR, and research engineering" />
 </a>
 
 <p>
-  <em>Bridging the gap between cutting-edge AI research and production-grade engineering.</em>
-</p>
-
-<p>
-  <a href="https://www.ahnafnafee.dev">🌐 Portfolio</a> •
-  <a href="./resume.pdf">📄 Resume (PDF)</a> •
+  <a href="https://www.ahnafnafee.dev">🌐 Project Portfolio</a> •
+  <a href="https://github.com/ahnafnafee/ahnafnafee/blob/main/resume.pdf">📄 Resume (PDF)</a> •
   <a href="https://scholar.google.com/citations?user=u15DO0cAAAAJ&hl=en">🎓 Google Scholar</a> •
+  <a href="https://www.ahnafnafee.dev/research">🔬 Research &amp; Papers</a> •
   <a href="https://orcid.org/0009-0000-9363-4536">🔬 ORCID</a>
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ahnafnafee&label=Profile%20views&color=5B8DEE&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/Public%20repo%20stars-400%2B-5B8DEE?style=flat-square" alt="400+ stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
   <img src="https://img.shields.io/github/followers/ahnafnafee?label=Followers&style=flat-square&color=5B8DEE" alt="GitHub followers" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborations-brightgreen?style=flat-square" alt="Open to collaborations" />
-  <img src="https://img.shields.io/badge/Location-United%20States-5B8DEE?style=flat-square" alt="Location" />
 </p>
 
 </div>
@@ -41,42 +28,64 @@ DCXR Lab, Drexel University, Paychex, Dynasty 11 Studios, PHL Collective.
 
 ## 🧑‍🔬 About Me
 
-I'm a **Computer Science PhD student** at **George Mason University**, focused on human-computer interaction and interactive systems, with anticipated graduation in June 2029. I have worked with the DCXR Lab since January 2026 and held a Graduate Research Assistant appointment in Summer 2026. Before grad school, I was a **DevOps Engineer at Mindex, working as a contractor for Paychex**, and **CTO at Dynasty 11 Studios**.
+I’m a **computer science PhD student at George Mason University** working on **immersive human-computer interaction (HCI)** in the **DCXR Lab**. I design and pilot interactive studies and build Unity/C# and Python tools for research in extended reality (XR).
 
-My work combines Unity/C# and Python research tooling with mobile/backend engineering, recommendation pipelines, and reproducible performance evaluation. I am seeking Summer 2027 research internships in HCI, human-centered AI, graphics, and ML systems.
-
-- 🔭 **Current work:** interactive research software, high-level classification tooling, and reproducible computational evaluation
-- 🌱 **Currently learning:** neural fields, diffusion models, differentiable rendering
-- 💬 **Ask me about:** AI × graphics, Kubernetes/OpenShift, CI/CD pipelines, technical leadership, game dev
-- 🤝 **Open to:** research collaborations, open-source contributions, internships, speaking opportunities
-- 📫 **Reach me at:** [ahnafnafee@gmail.com](mailto:ahnafnafee@gmail.com)
+🔭 **Seeking Summer 2027 research internships** in HCI, UX research, human-centered AI, graphics, and ML systems.
 
 ---
 
 ## 🔬 Research Focus
 
-<table>
-<tr>
-<td width="33%" valign="top">
+```mermaid
+---
+config:
+  flowchart:
+    nodeSpacing: 24
+    rankSpacing: 28
+---
+flowchart TB
+    accTitle: Human-computer interaction research focus
+    accDescr: Immersive HCI is the primary focus. Related areas are XR study design, human-centered AI, and graphics evaluation.
+    focus(["Immersive HCI"])
+    xr("XR Study Design<br/>Unity XR")
+    ai("Human–AI<br/>Interaction")
+    graphics("3D Graphics<br/>Mesh evaluation")
+    focus --- xr
+    focus --- ai
+    focus --- graphics
 
-### 🎨 Generative AI × 3D
-Research interests include controllable 3D content generation and creative tools. These interests are separate from completed project results.
+    classDef focusStyle fill:#173a72,stroke:#7aa5fc,color:#ffffff,stroke-width:2px
+    classDef xrStyle fill:#174c69,stroke:#63b6e1,color:#ffffff
+    classDef aiStyle fill:#4b347d,stroke:#a68be9,color:#ffffff
+    classDef graphicsStyle fill:#165349,stroke:#58c6ab,color:#ffffff
+    class focus focusStyle
+    class xr xrStyle
+    class ai aiStyle
+    class graphics graphicsStyle
+```
 
-</td>
-<td width="33%" valign="top">
+[HCI, AI, and 3D graphics research ↗](https://www.ahnafnafee.dev/research)
 
-### 🔧 Graphics evaluation
-Course work includes a factorial computational benchmark of mesh-decimation approaches, documented in a course report.
+---
 
-</td>
-<td width="33%" valign="top">
+## 🎯 Featured Work
 
-### 🖥️ Immersive HCI
-Unity/C# and Python tooling supporting IRB-approved human-subjects research. My contribution is research-software engineering; completed participant-study findings are not claimed.
+- 🎮 **[Player 2](https://www.ahnafnafee.dev/portfolio/player2)** · Matchmaking app that pairs gamers by playstyle.
+- 🎨 **[Mesh Simplification Benchmark](https://www.ahnafnafee.dev/research/mesh-decimation-benchmark)** · Course project comparing speed and geometric accuracy on CAD models and 3D scans.
+- 📱 **[Rally](https://www.ahnafnafee.dev/portfolio/rally)** · Mobile app for finding nearby courts and checking availability reported by players.
 
-</td>
-</tr>
-</table>
+[Software and game development portfolio ↗](https://www.ahnafnafee.dev/portfolio)
+
+---
+
+## ⭐ Open Source
+
+**400+ stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
+
+| Project | Stars |
+| :--- | ---: |
+| 🎵 **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [![SongMirror GitHub stars](https://img.shields.io/github/stars/ahnafnafee/songmirror?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/songmirror/stargazers) |
+| 📄 **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [![Local LLM PDF OCR GitHub stars](https://img.shields.io/github/stars/ahnafnafee/local-llm-pdf-ocr?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
 
 ---
 
@@ -84,98 +93,114 @@ Unity/C# and Python tooling supporting IRB-approved human-subjects research. My 
 
 | Role | Organization | Period |
 | --- | --- | --- |
-| 🎓 Graduate Teaching Assistant | George Mason University | Aug 2025 - May 2026; Aug 2026 - Present |
-| Researcher; GRA appointment in Summer 2026 | DCXR Lab, George Mason University | Jan 2026 - Present |
+| 🎓 Graduate Teaching Assistant | George Mason University | Aug 2025 – May 2026, Aug 2026 – Present |
+| Researcher (GRA in Summer 2026) | DCXR Lab, George Mason University | Jan 2026 - Present |
 | ☁️ DevOps Engineer | Mindex, contractor for Paychex | Feb 2023 - Aug 2025 |
 | 🚀 Chief Technology Officer | Dynasty 11 Studios | Jun 2022 – Feb 2023 |
 | 💻 Software Engineer | Dynasty 11 Studios | Sep 2021 – Jun 2022 |
 | 📚 Teaching Assistant | Drexel University | Sep 2021 – Jun 2022 |
 | 🎮 Technical Engineer | PHL Collective | Mar 2021 - Sep 2021 |
 
-**Selected impact:** reduced cloud costs by **80%** at Dynasty 11 Studios; standardized Kubernetes/OpenShift deployments across **10+ service teams** at Mindex; automated TLS renewals, eliminating manual work and reported certificate-expiration downtime.
+**Selected impact.** Reduced cloud costs by **80%** at Dynasty 11 Studios and standardized Kubernetes/OpenShift deployments across **10+ service teams** at Mindex.
 
-Player 2 is continuing independent work, separate from my former CTO appointment. Its recommendation pipeline uses Python/LightGBM and Java shadow scoring. Scale tests use synthetic data: a one-million-user warm-feed benchmark improved from 7.4 seconds to 0.70-1.69 seconds, while modeled mixed-workload capacity increased from 39 to 330 requests per second. These are test results, not production user counts or demonstrated recommendation-quality gains.
+<details>
+<summary>Recommendation projects and benchmark results</summary>
 
-I also completed two independent offline recommendation studies on the public MovieLens 1M explicit-rating dataset. The temporal LambdaRank comparison did not beat its validation-selected popularity control (NDCG@10 0.108 vs. 0.190; paired difference -0.082, 95% interval [-0.093, -0.071]). A separate next-positive-rating study found a causal Transformer exceeded a GRU by 0.014 NDCG@10 (95% paired user-bootstrap interval [0.008, 0.020]), while its descriptive gap over recent popularity was only 0.0013. Both studies evaluate observed rating activity, not exposure, views, engagement, or online lift.
+- **Player 2.** I continue to work on Player 2 independently. With synthetic data, a warm-feed benchmark for one million simulated users dropped from 7.4 seconds to 0.70–1.69 seconds. Modeled mixed-workload capacity rose from 39 to 330 requests per second.
+- **Offline ranking.** On MovieLens 1M, temporal LambdaRank underperformed a validation-selected popularity baseline (NDCG@10 of 0.108 vs. 0.190).
+- **Next-rating prediction.** In a separate MovieLens 1M study, a causal Transformer improved on a GRU by 0.014 NDCG@10 (95% paired user-bootstrap interval [0.008, 0.020]). Its descriptive gap over recent popularity was 0.0013. Both studies evaluated observed rating activity.
 
-📄 **Full details:** [resume.pdf](./resume.pdf)
+</details>
 
 ---
 
 ## 🛠️ Technical Stack
 
-#### 🤖 AI / ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
 #### 🎨 Graphics & XR
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal](https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=khronosgroup&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+
+<p>
+  <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&amp;logo=unity&amp;logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white">
+  <img alt="Unreal" src="https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&amp;logo=unrealengine&amp;logoColor=white">
+  <img alt="OpenGL" src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&amp;logo=opengl&amp;logoColor=white">
+  <img alt="WebGL" src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&amp;logo=webgl&amp;logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+  <img alt="GLSL" src="https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&amp;logo=khronosgroup&amp;logoColor=white">
+  <img alt="Blender" src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&amp;logo=blender&amp;logoColor=white">
+</p>
+
+#### 🤖 AI / ML
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black">
+  <img alt="Qwen-VL" src="https://img.shields.io/badge/Qwen--VL-615CED?style=for-the-badge">
+  <img alt="PyMuPDF" src="https://img.shields.io/badge/PyMuPDF-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+</p>
+
+#### 📱 Mobile
+
+<p>
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB">
+  <img alt="Expo" src="https://img.shields.io/badge/Expo-252746?style=for-the-badge&amp;logo=expo&amp;logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white">
+</p>
 
 #### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+<p>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazon-aws&amp;logoColor=white">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white">
+  <img alt="OpenShift" src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&amp;logo=redhatopenshift&amp;logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&amp;logo=terraform&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare%20Workers-A94313?style=for-the-badge&amp;logo=cloudflareworkers&amp;logoColor=white">
+  <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-2C3E62?style=for-the-badge&amp;logo=opentelemetry&amp;logoColor=white">
+</p>
 
 #### 💻 Languages & Backend
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+<p>
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007D70?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-3E6E1C?style=for-the-badge&amp;logo=springboot&amp;logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-185C45?style=for-the-badge&amp;logo=supabase&amp;logoColor=white">
+  <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-4169A1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+</p>
 
 #### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
+  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
+  <img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white">
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
+
+[GitHub contribution calendar](https://github.com/ahnafnafee#js-contribution-activity-description) · **11,379 contributions** in the 12 months through November 2026.
 
 <div align="center">
 
-<img src="https://github.com/ahnafnafee/github-stats/blob/master/generated/overview.svg" alt="Ahnaf's GitHub overview stats" />
-<img src="https://github.com/ahnafnafee/github-stats/blob/master/generated/languages.svg" alt="Most-used languages" />
+<a href="https://github.com/ahnafnafee#js-contribution-activity-description">
+  <img src="https://streak-stats.demolab.com?user=ahnafnafee&theme=tokyonight&hide_border=true" alt="Ahnaf An Nafee’s GitHub contribution and streak stats" />
+</a>
 
 </div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ahnafnafee&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ahnafnafee&theme=tokyonight&no-frame=true&column=7&margin-w=6&margin-h=6" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 🎯 Featured Work
-
-Check out my portfolio at **[ahnafnafee.dev/portfolio](https://www.ahnafnafee.dev/portfolio)** for:
-
-- 🎮 **Game development** — Unity, Unreal Engine, gameplay systems, shipped titles
-- 🎨 **3D graphics & technical art** — shaders, real-time rendering, procedural generation
-- 💻 **Full-stack applications** — React, Node.js, TypeScript, cloud-native backends
-- 🤖 **Applied ML tooling**: offline recommendation evaluation, shadow scoring, and local document processing
 
 ---
 
@@ -215,7 +240,7 @@ Check out my portfolio at **[ahnafnafee.dev/portfolio](https://www.ahnafnafee.de
 
 ## 💬 Let's Collaborate
 
-I'm always open to collaborations with researchers and industry partners pushing the boundaries of AI and graphics. Whether it's a research project, an open-source contribution, or a challenging engineering problem — **[reach out](mailto:ahnafnafee@gmail.com)**.
+I’m open to research and open-source collaborations. **[Get in touch](mailto:ahnafnafee@gmail.com)**.
 
 <div align="center">
 
