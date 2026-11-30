@@ -17,9 +17,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/Public%20repo%20stars-400%2B-5B8DEE?style=flat-square" alt="400+ stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
-  <img src="https://img.shields.io/github/followers/ahnafnafee?label=Followers&style=flat-square&color=5B8DEE" alt="GitHub followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborations-brightgreen?style=flat-square" alt="Open to collaborations" />
+  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/%E2%98%85%20%20400%2B%20repo%20stars-245488?style=flat" alt="400+ stars across Ahnaf An Nafee’s public GitHub repositories" height="24" /></a>
+  <a href="https://github.com/ahnafnafee?tab=followers"><img src="https://img.shields.io/github/followers/ahnafnafee?label=Followers&amp;style=flat&amp;labelColor=57427C&amp;color=57427C&amp;logo=github&amp;logoColor=E9DFFF" alt="GitHub followers" height="24" /></a>
+  <a href="mailto:ahnafnafee@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20%20Open%20to%20collaboration-226154?style=flat" alt="Get in touch about a collaboration" height="24" /></a>
 </p>
 
 </div>
@@ -244,8 +244,11 @@ I’m open to research and open-source collaborations. **[Get in touch](mailto:a
 
 <div align="center">
 
+<a href="https://github.com/sponsors/ahnafnafee">
+  <img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-85385F?style=flat&amp;logo=githubsponsors&amp;logoColor=FFE3F0" alt="Sponsor Ahnaf An Nafee on GitHub" height="24" />
+</a>
 <a href="https://ko-fi.com/ahnafnafee">
-  <img src="https://img.shields.io/badge/Support%20my%20work-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" />
+  <img src="https://img.shields.io/badge/Support%20on%20Ko--fi-774139?style=flat&amp;logo=kofi&amp;logoColor=FFE8DE" alt="Support Ahnaf An Nafee on Ko-fi" height="24" />
 </a>
 
 <br /><br />
