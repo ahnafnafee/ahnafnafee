@@ -17,7 +17,9 @@
 </p>
 
 <p>
+<!-- profile:header-stars:start -->
   <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/400%2B%20repo%20stars-18181B?style=for-the-badge" alt="400+ stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
+<!-- profile:header-stars:end -->
   <a href="https://github.com/ahnafnafee"><img src="https://img.shields.io/github/followers/ahnafnafee?label=Follow&amp;style=for-the-badge&amp;labelColor=18181B&amp;color=303038&amp;logo=github&amp;logoColor=white" alt="Follow Ahnaf An Nafee on GitHub" /></a>
   <a href="mailto:ahnafnafee@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20collaboration-18181B?style=for-the-badge" alt="Get in touch about a collaboration" /></a>
 </p>
@@ -42,29 +44,26 @@ config:
   flowchart:
     nodeSpacing: 24
     rankSpacing: 28
+    wrappingWidth: 180
 ---
 flowchart TB
-    accTitle: Human-computer interaction research focus
-    accDescr: Immersive HCI is the primary focus. Related areas are XR study design, human-centered AI, and graphics evaluation.
-    focus(["Immersive HCI"])
-    xr("XR Study Design<br/>Unity XR")
-    ai("Human–AI<br/>Interaction")
-    graphics("3D Graphics<br/>Mesh evaluation")
-    focus --- xr
-    focus --- ai
-    focus --- graphics
+    accTitle: Human-computer interaction research
+    accDescr: Human-computer interaction connects study design, interactive prototyping, and evaluation with users.
+    hci(["Human–Computer Interaction"])
+    study("Study Design<br/>Questions and tasks")
+    prototype("Prototyping<br/>Interactive systems")
+    evaluation("User Evaluation<br/>Behavior and feedback")
+    hci --- study
+    hci --- prototype
+    hci --- evaluation
 
     classDef focusStyle fill:#173a72,stroke:#7aa5fc,color:#ffffff,stroke-width:2px
-    classDef xrStyle fill:#174c69,stroke:#63b6e1,color:#ffffff
-    classDef aiStyle fill:#4b347d,stroke:#a68be9,color:#ffffff
-    classDef graphicsStyle fill:#165349,stroke:#58c6ab,color:#ffffff
-    class focus focusStyle
-    class xr xrStyle
-    class ai aiStyle
-    class graphics graphicsStyle
+    classDef practiceStyle fill:#204763,stroke:#79b7d8,color:#ffffff
+    class hci focusStyle
+    class study,prototype,evaluation practiceStyle
 ```
 
-[HCI, AI, and 3D graphics research ↗](https://www.ahnafnafee.dev/research)
+[Research projects and papers ↗](https://www.ahnafnafee.dev/research)
 
 ---
 
@@ -78,14 +77,33 @@ flowchart TB
 
 ---
 
+## 📝 Latest from my website
+
+<!-- profile:website:start -->
+### Recent blog posts
+
+- [FlowGate in Five Minutes: My Lightning Talk at the GMU PhD Research Symposium](https://www.ahnafnafee.dev/blog/flowgate-lightning-talk) · Nov 20, 2026
+- [Airlock: Private File Transfer Across Your Own Devices](https://www.ahnafnafee.dev/blog/airlock-private-tailscale-file-transfer) · Aug 17, 2026
+- [Revamping and Scaling Player 2: Infrastructure, Product, and Marketing](https://www.ahnafnafee.dev/blog/building-player-2-sole-developer) · Jul 14, 2026
+
+### Recent research
+
+- [Keeping Up with the Ride: Motion-Aware Compression for Wireless VR Cycling](https://www.ahnafnafee.dev/research/wireless-vr-cycling-compression) · Nov 20, 2026
+- [When Sequence Models Earn Their Complexity: A Basket-Level Evaluation of Rating Activity](https://www.ahnafnafee.dev/research/sequence-models-rating-activity) · Sep 23, 2026
+<!-- profile:website:end -->
+
+---
+
 ## ⭐ Open Source
 
+<!-- profile:open-source:start -->
 **400+ stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
 
 | Project | Stars |
 | :--- | ---: |
 | 🎵 **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [![SongMirror GitHub stars](https://img.shields.io/github/stars/ahnafnafee/songmirror?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/songmirror/stargazers) |
 | 📄 **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [![Local LLM PDF OCR GitHub stars](https://img.shields.io/github/stars/ahnafnafee/local-llm-pdf-ocr?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
+<!-- profile:open-source:end -->
 
 ---
 
@@ -192,7 +210,7 @@ flowchart TB
 
 ## 📊 GitHub Activity
 
-[GitHub contribution calendar](https://github.com/ahnafnafee#js-contribution-activity-description) · **11,379 contributions** in the 12 months through November 2026.
+[GitHub contribution calendar](https://github.com/ahnafnafee#js-contribution-activity-description)
 
 <div align="center">
 
