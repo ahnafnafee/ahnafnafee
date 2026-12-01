@@ -18,7 +18,7 @@
 
 <p>
 <!-- profile:header-stars:start -->
-  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/400%2B%20repo%20stars-18181B?style=for-the-badge" alt="400+ stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
+  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/416%20repo%20stars-18181B?style=for-the-badge" alt="416 stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
 <!-- profile:header-stars:end -->
   <a href="https://github.com/ahnafnafee"><img src="https://img.shields.io/github/followers/ahnafnafee?label=Follow&amp;style=for-the-badge&amp;labelColor=18181B&amp;color=303038&amp;logo=github&amp;logoColor=white" alt="Follow Ahnaf An Nafee on GitHub" /></a>
   <a href="mailto:ahnafnafee@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20collaboration-18181B?style=for-the-badge" alt="Get in touch about a collaboration" /></a>
@@ -97,12 +97,13 @@ flowchart TB
 ## ⭐ Open Source
 
 <!-- profile:open-source:start -->
-**400+ stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
+**416 stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
 
-| Project | Stars |
+| Most-starred repository | Stars |
 | :--- | ---: |
-| 🎵 **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [![SongMirror GitHub stars](https://img.shields.io/github/stars/ahnafnafee/songmirror?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/songmirror/stargazers) |
-| 📄 **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [![Local LLM PDF OCR GitHub stars](https://img.shields.io/github/stars/ahnafnafee/local-llm-pdf-ocr?style=flat-square&label=stars&color=5B8DEE)](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
+| **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [189](https://github.com/ahnafnafee/songmirror/stargazers) |
+| **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [138](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
+| **[PostScript Preview](https://github.com/ahnafnafee/PostScript-Preview)**<br>Preview PostScript and EPS files in VS Code. | [10](https://github.com/ahnafnafee/PostScript-Preview/stargazers) |
 <!-- profile:open-source:end -->
 
 ---
