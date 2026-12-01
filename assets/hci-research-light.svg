@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="184" viewBox="0 0 704 184" role="img" aria-labelledby="hci-light-title hci-light-desc">
+  <title id="hci-light-title">Human–Computer Interaction</title>
+  <desc id="hci-light-desc">HCI research connects study design, interactive prototyping, and evaluation with users.</desc>
+
+  <rect x="0.5" y="0.5" width="703" height="183" rx="12" fill="#F6F8FA" stroke="#D1D9E0"/>
+  <path d="M32 87H472" stroke="#728297" stroke-width="2"/>
+  <g stroke-width="2">
+    <circle cx="32" cy="87" r="5" fill="#0969DA" stroke="#0969DA"/>
+    <circle cx="252" cy="87" r="5" fill="#F6F8FA" stroke="#728297"/>
+    <circle cx="472" cy="87" r="5" fill="#F6F8FA" stroke="#728297"/>
+  </g>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#1F2328">
+    <text x="28" y="54" font-size="34" font-weight="700" letter-spacing="-0.75">Human–Computer Interaction</text>
+    <g font-size="22" font-weight="650">
+      <text x="28" y="124">Study design</text>
+      <text x="248" y="124">Prototyping</text>
+      <text x="468" y="124">User evaluation</text>
+    </g>
+    <g font-size="18" fill="#4A596A">
+      <text x="28" y="151">Questions and tasks</text>
+      <text x="248" y="151">Interactive systems</text>
+      <text x="468" y="151">Behavior and feedback</text>
+    </g>
+  </g>
+</svg>

@@ -38,30 +38,10 @@ I’m a **computer science PhD student at George Mason University** working on *
 
 ## 🔬 Research Focus
 
-```mermaid
----
-config:
-  flowchart:
-    nodeSpacing: 24
-    rankSpacing: 28
-    wrappingWidth: 180
----
-flowchart TB
-    accTitle: Human-computer interaction research
-    accDescr: Human-computer interaction connects study design, interactive prototyping, and evaluation with users.
-    hci(["Human–Computer Interaction"])
-    study("Study Design<br/>Questions and tasks")
-    prototype("Prototyping<br/>Interactive systems")
-    evaluation("User Evaluation<br/>Behavior and feedback")
-    hci --- study
-    hci --- prototype
-    hci --- evaluation
-
-    classDef focusStyle fill:#173a72,stroke:#7aa5fc,color:#ffffff,stroke-width:2px
-    classDef practiceStyle fill:#204763,stroke:#79b7d8,color:#ffffff
-    class hci focusStyle
-    class study,prototype,evaluation practiceStyle
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hci-research-dark.svg">
+  <img src="./assets/hci-research-light.svg" width="704" alt="Human–computer interaction research through study design, interactive prototyping, and user evaluation.">
+</picture>
 
 [Research projects and papers ↗](https://www.ahnafnafee.dev/research)
 
