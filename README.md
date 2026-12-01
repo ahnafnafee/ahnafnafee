@@ -69,8 +69,8 @@ flowchart TB
 
 ## 🎯 Featured Work
 
+- 🧠 **[FlowGate](https://www.ahnafnafee.dev/blog/flowgate-lightning-talk)** · GMU PhD Research Symposium lightning talk on brain sensing and rider absorption in cycling games.
 - 🎮 **[Player 2](https://www.ahnafnafee.dev/portfolio/player2)** · Matchmaking app that pairs gamers by playstyle.
-- 🎨 **[Mesh Simplification Benchmark](https://www.ahnafnafee.dev/research/mesh-decimation-benchmark)** · Course project comparing speed and geometric accuracy on CAD models and 3D scans.
 - 📱 **[Rally](https://www.ahnafnafee.dev/portfolio/rally)** · Mobile app for finding nearby courts and checking availability reported by players.
 
 [Software and game development portfolio ↗](https://www.ahnafnafee.dev/portfolio)
@@ -105,31 +105,6 @@ flowchart TB
 | **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [138](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
 | **[PostScript Preview](https://github.com/ahnafnafee/PostScript-Preview)**<br>Preview PostScript and EPS files in VS Code. | [10](https://github.com/ahnafnafee/PostScript-Preview/stargazers) |
 <!-- profile:open-source:end -->
-
----
-
-## 💼 Professional Background
-
-| Role | Organization | Period |
-| --- | --- | --- |
-| 🎓 Graduate Teaching Assistant | George Mason University | Aug 2025 – May 2026, Aug 2026 – Present |
-| Researcher (GRA in Summer 2026) | DCXR Lab, George Mason University | Jan 2026 - Present |
-| ☁️ DevOps Engineer | Mindex, contractor for Paychex | Feb 2023 - Aug 2025 |
-| 🚀 Chief Technology Officer | Dynasty 11 Studios | Jun 2022 – Feb 2023 |
-| 💻 Software Engineer | Dynasty 11 Studios | Sep 2021 – Jun 2022 |
-| 📚 Teaching Assistant | Drexel University | Sep 2021 – Jun 2022 |
-| 🎮 Technical Engineer | PHL Collective | Mar 2021 - Sep 2021 |
-
-**Selected impact.** Reduced cloud costs by **80%** at Dynasty 11 Studios and standardized Kubernetes/OpenShift deployments across **10+ service teams** at Mindex.
-
-<details>
-<summary>Recommendation projects and benchmark results</summary>
-
-- **Player 2.** I continue to work on Player 2 independently. With synthetic data, a warm-feed benchmark for one million simulated users dropped from 7.4 seconds to 0.70–1.69 seconds. Modeled mixed-workload capacity rose from 39 to 330 requests per second.
-- **Offline ranking.** On MovieLens 1M, temporal LambdaRank underperformed a validation-selected popularity baseline (NDCG@10 of 0.108 vs. 0.190).
-- **Next-rating prediction.** In a separate MovieLens 1M study, a causal Transformer improved on a GRU by 0.014 NDCG@10 (95% paired user-bootstrap interval [0.008, 0.020]). Its descriptive gap over recent popularity was 0.0013. Both studies evaluated observed rating activity.
-
-</details>
 
 ---
 
