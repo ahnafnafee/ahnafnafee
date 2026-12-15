@@ -218,15 +218,6 @@ I’m open to research and open-source collaborations. **[Get in touch](mailto:a
 
 <div align="center">
 
-<a href="https://github.com/sponsors/ahnafnafee">
-  <img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-85385F?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=FFE3F0" alt="Sponsor Ahnaf An Nafee on GitHub" />
-</a>
-<a href="https://ko-fi.com/ahnafnafee">
-  <img src="https://img.shields.io/badge/Support%20on%20Ko--fi-774139?style=for-the-badge&amp;logo=kofi&amp;logoColor=FFE8DE" alt="Support Ahnaf An Nafee on Ko-fi" />
-</a>
-
-<br /><br />
-
 <sub>⭐ If you find my work interesting, consider starring a repo or <a href="https://github.com/ahnafnafee">following me</a> for updates.</sub>
 
 </div>
