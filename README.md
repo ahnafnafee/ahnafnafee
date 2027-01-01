@@ -18,7 +18,7 @@
 
 <p>
 <!-- profile:header-stars:start -->
-  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/540%20repo%20stars-18181B?style=for-the-badge" alt="540 stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
+  <a href="https://github.com/ahnafnafee?tab=repositories"><img src="https://img.shields.io/badge/541%20repo%20stars-18181B?style=for-the-badge" alt="541 stars across Ahnaf An Nafee’s public GitHub repositories" /></a>
 <!-- profile:header-stars:end -->
   <a href="https://github.com/ahnafnafee"><img src="https://img.shields.io/github/followers/ahnafnafee?label=Follow&amp;style=for-the-badge&amp;labelColor=18181B&amp;color=303038&amp;logo=github&amp;logoColor=white" alt="Follow Ahnaf An Nafee on GitHub" /></a>
   <a href="mailto:ahnafnafee@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20collaboration-18181B?style=for-the-badge" alt="Get in touch about a collaboration" /></a>
@@ -62,9 +62,9 @@ I’m a **computer science PhD student at George Mason University** working on *
 <!-- profile:website:start -->
 ### Recent blog posts
 
+- [What Goes Into a Coding Agent Harness? A Tour of Runleaf](https://www.ahnafnafee.dev/blog/runleaf-coding-harness) · Dec 31, 2026
 - [The FlyingBike Fleet: Slack Builds, Signed Releases, and Gym Kiosks](https://www.ahnafnafee.dev/blog/flyingbike-fleet-devops) · Dec 3, 2026
 - [FlowGate in Five Minutes: My Lightning Talk at the GMU PhD Research Symposium](https://www.ahnafnafee.dev/blog/flowgate-lightning-talk) · Nov 20, 2026
-- [Airlock: Private File Transfer Across Your Own Devices](https://www.ahnafnafee.dev/blog/airlock-private-tailscale-file-transfer) · Aug 17, 2026
 
 ### Recent research
 
@@ -77,11 +77,11 @@ I’m a **computer science PhD student at George Mason University** working on *
 ## ⭐ Open Source
 
 <!-- profile:open-source:start -->
-**540 stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
+**541 stars across my public repositories** · [GitHub contribution activity ↗](https://github.com/ahnafnafee#js-contribution-activity-description)
 
 | Most-starred repository | Stars |
 | :--- | ---: |
-| **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [247](https://github.com/ahnafnafee/songmirror/stargazers) |
+| **[SongMirror](https://github.com/ahnafnafee/songmirror)**<br>Self-hosted playlist sync. [SongMirror demo](https://www.ahnafnafee.dev/portfolio/songmirror) | [248](https://github.com/ahnafnafee/songmirror/stargazers) |
 | **[Local LLM PDF OCR](https://github.com/ahnafnafee/local-llm-pdf-ocr)**<br>Searchable PDFs using local vision models. [OCR write-up](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) | [147](https://github.com/ahnafnafee/local-llm-pdf-ocr/stargazers) |
 | **[pinned-calendar](https://github.com/ahnafnafee/pinned-calendar)**<br>📌 Pin this week's Google Calendar events + to-dos to your Android notification shade — self-healing,… | [61](https://github.com/ahnafnafee/pinned-calendar/stargazers) |
 <!-- profile:open-source:end -->
